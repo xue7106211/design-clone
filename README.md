@@ -14,13 +14,13 @@ High-fidelity webpage clone skill for Cursor / Claude Code agents. Merges **Desi
 ### Cursor (personal skill)
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/design-clone.git ~/.cursor/skills/design-clone
+git clone https://github.com/xue7106211/design-clone.git ~/.cursor/skills/design-clone
 ```
 
 Or on Windows:
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/design-clone.git $env:USERPROFILE\.cursor\skills\design-clone
+git clone https://github.com/xue7106211/design-clone.git $env:USERPROFILE\.cursor\skills\design-clone
 ```
 
 Restart Cursor or start a new agent session. The skill auto-discovers from `~/.cursor/skills/`.
@@ -28,13 +28,13 @@ Restart Cursor or start a new agent session. The skill auto-discovers from `~/.c
 ### Claude Code
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/design-clone.git ~/.claude/skills/design-clone
+git clone https://github.com/xue7106211/design-clone.git ~/.claude/skills/design-clone
 ```
 
 ### Skills CLI (optional)
 
 ```bash
-npx skills add YOUR_USERNAME/design-clone
+npx skills add xue7106211/design-clone
 ```
 
 ## Usage
@@ -62,7 +62,7 @@ your-project/
 
 ## Reference example
 
-See [stateofaidesign-clone](https://github.com/YOUR_USERNAME/stateofaidesign-clone) for a complete output from cloning [stateofaidesign.com](https://stateofaidesign.com/).
+See [stateofaidesign-clone](https://github.com/xue7106211/stateofaidesign-clone) for a complete output from cloning [stateofaidesign.com](https://stateofaidesign.com/).
 
 ## Origin
 
