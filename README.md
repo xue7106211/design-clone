@@ -1,3 +1,5 @@
+> **Migration notice:** This skill now lives in the [`allen-skills`](https://github.com/xue7106211/allen-skills) monorepo. This repository is kept for reference and is no longer updated. Install from: `npx skills add xue7106211/allen-skills --skill design-clone`
+
 # design-clone
 
 High-fidelity webpage clone skill for Cursor / Claude Code agents. Merges **Design DNA** extraction with **evidence-based surface recon** to produce local, runnable clones from URLs.
